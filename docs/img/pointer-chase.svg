@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" role="img" aria-label="Pointer-chase latency on the STM32F769: cycles per dependent load against working-set size">
+<rect width="860" height="420" fill="#ffffff"/>
+<text x="64" y="26" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#191919">Latency jumps where the working set outgrows the 16 KiB D-cache</text>
+<text x="64" y="46" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666">Pointer chase, cycles per dependent load. STM32F769NI at 216 MHz, measured 2026-11-20.</text>
+<line x1="64" y1="364.0" x2="628" y2="364.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="54" y="368.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="end">0</text>
+<line x1="64" y1="304.0" x2="628" y2="304.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="54" y="308.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="end">2</text>
+<line x1="64" y1="244.0" x2="628" y2="244.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="54" y="248.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="end">4</text>
+<line x1="64" y1="184.0" x2="628" y2="184.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="54" y="188.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="end">6</text>
+<line x1="64" y1="124.0" x2="628" y2="124.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="54" y="128.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="end">8</text>
+<line x1="64" y1="64.0" x2="628" y2="64.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="54" y="68.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="end">10</text>
+<text x="64.0" y="384" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="middle">1</text>
+<text x="144.6" y="384" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="middle">2</text>
+<text x="225.1" y="384" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="middle">4</text>
+<text x="305.7" y="384" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="middle">8</text>
+<text x="386.3" y="384" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="middle">16</text>
+<text x="466.9" y="384" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="middle">32</text>
+<text x="547.4" y="384" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="middle">64</text>
+<text x="628.0" y="384" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="middle">128</text>
+<text x="346.0" y="410" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="middle">Working set, KiB</text>
+<line x1="386.3" y1="64" x2="386.3" y2="364" stroke="#666666" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="378.3" y="76" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666" text-anchor="end">D-cache size</text>
+<path d="M64.0,94.0 L144.6,94.0 L225.1,94.0 L305.7,94.0 L386.3,94.0 L466.9,94.0 L547.4,94.0 L628.0,94.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="94.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="144.6" cy="94.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="225.1" cy="94.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="305.7" cy="94.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="386.3" cy="94.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="466.9" cy="94.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="547.4" cy="94.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="628.0" cy="94.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="640.0" y="84.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">SRAM1, non-cacheable (MPU)</text>
+<path d="M64.0,124.0 L144.6,124.0 L225.1,124.0 L305.7,124.0 L386.3,124.0 L466.9,124.0 L547.4,124.0 L628.0,124.0" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="124.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="144.6" cy="124.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="225.1" cy="124.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="305.7" cy="124.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="386.3" cy="124.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="466.9" cy="124.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="547.4" cy="124.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="628.0" cy="124.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="640.0" y="146.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">SRAM1, caches off</text>
+<path d="M64.0,304.0 L144.6,304.0 L225.1,304.0 L305.7,304.0 L386.3,304.0 L466.9,148.6 L547.4,117.4 L628.0,107.2" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="304.0" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="144.6" cy="304.0" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="225.1" cy="304.0" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="305.7" cy="304.0" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="386.3" cy="304.0" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="466.9" cy="148.6" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="547.4" cy="117.4" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<circle cx="628.0" cy="107.2" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="640.0" y="111.2" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">SRAM1, I+D write-back</text>
+<path d="M64.0,304.0 L144.6,304.0 L225.1,304.0 L305.7,304.0 L386.3,304.0 L466.9,304.0 L547.4,304.0" fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="304.0" r="4" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<circle cx="144.6" cy="304.0" r="4" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<circle cx="225.1" cy="304.0" r="4" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<circle cx="305.7" cy="304.0" r="4" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<circle cx="386.3" cy="304.0" r="4" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<circle cx="466.9" cy="304.0" r="4" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<circle cx="547.4" cy="304.0" r="4" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<text x="559.4" y="308.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#191919">DTCM (any configuration)</text>
+</svg>

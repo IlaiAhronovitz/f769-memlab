@@ -1,5 +1,9 @@
 # f769-memlab
 
+[![ci](https://github.com/IlaiAhronovitz/f769-memlab/actions/workflows/ci.yml/badge.svg)](https://github.com/IlaiAhronovitz/f769-memlab/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![MISRA C:2012 gate](https://img.shields.io/badge/MISRA%20C%3A2012-gate%20in%20CI-informational.svg)
+
 Measuring the Cortex-M7 memory system of an STM32F769 on real hardware: what the
 L1 caches, the TCMs, write-through versus write-back and the MPU actually cost
 in cycles, and what goes wrong when DMA and a write-back D-cache share memory.
@@ -7,6 +11,17 @@ in cycles, and what goes wrong when DMA and a write-back D-cache share memory.
 Bare-metal C, register level, no HAL. The timed loops run from ITCM, so the
 instruction side is the same in every configuration and only the data side is
 measured.
+
+![Pointer-chase latency against working-set size](docs/img/pointer-chase.svg)
+
+**Measured on the board (2026-11-20):**
+
+- A dependent load costs 2 cycles from DTCM or from a cache hit, 8 cycles from uncached SRAM1, and 8.6 cycles on a
+  cache miss.
+- Without cache maintenance, a DMA copy next to a write-back D-cache left **2048 of 2048 words stale**.
+- Cleaning the source and invalidating the destination fixes it for 27.6 µs per 8 KiB at 216 MHz.
+
+The full tables, the method and the limits are below.
 
 ## Board
 
@@ -136,7 +151,6 @@ measured build.
    behind the cache, and MPU attributes for it.
 3. Ethernet MAC with DMA descriptors in DTCM versus cacheable SRAM: the same
    coherence problem on a real peripheral, and raw L2 frame throughput.
-4. CI: build and host tests on every push (`.github/workflows/ci.yml`).
 
 ## Limits
 
@@ -145,3 +159,7 @@ measured build.
   the matching errata sheet.
 - Soft-float build, so the FPU stays off. It plays no part in these
   measurements.
+
+## License
+
+MIT, see [`LICENSE`](LICENSE). ST's factory image is not part of this repository.
